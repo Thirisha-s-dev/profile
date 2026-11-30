@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thirisha S | Software Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#f6f9ff;--surface:#ffffff;--ink:#0b1f3f;--muted:#51627f;--line:#dbe5f6;--blue:#1d4ed8;--blue-d:#14378f;--tint:#e8f0ff;--on-blue:#ffffff;--hero:#0f3fb5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1427;--surface:#101e38;--ink:#e8efff;--muted:#9fb1d1;--line:#1e3158;--blue:#6ea0ff;--blue-d:#9dbfff;--tint:#15264a;--on-blue:#081226;--hero:#0c2a6b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1427;--surface:#101e38;--ink:#e8efff;--muted:#9fb1d1;--line:#1e3158;--blue:#6ea0ff;--blue-d:#9dbfff;--tint:#15264a;--on-blue:#081226;--hero:#0c2a6b;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;font-size:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+a{color:var(--blue);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-weight:800;font-size:18px;color:var(--ink)}
+.brand span{color:var(--blue)}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{color:var(--muted);font-weight:600;font-size:14px;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.links a:hover{background:var(--tint);color:var(--blue)}
+.hero{background:var(--hero);color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero p.role{margin:0 0 10px;font-weight:600;color:#bcd2ff}
+.hero h1{margin:0;font-size:clamp(40px,7vw,68px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.hero p.obj{margin:20px 0 28px;font-size:18px;max-width:54ch;color:#e3ecff}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;font-size:15px}
+.btn.primary{background:#fff;color:#0f3fb5}
+.btn.ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.facts{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:22px;margin:0;list-style:none}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px}
+.facts li:last-child{border-bottom:0}
+.facts b{font-weight:700;text-align:right}
+.facts span{color:#bcd2ff}
+section{padding:68px 0}
+section:nth-of-type(even){background:var(--surface);border-block:1px solid var(--line)}
+h2{margin:0 0 8px;font-size:clamp(26px,4vw,34px);font-weight:800;letter-spacing:-.01em}
+h2::after{content:"";display:block;width:48px;height:4px;border-radius:2px;background:var(--blue);margin-top:10px}
+.lead{color:var(--muted);margin:14px 0 32px;max-width:60ch}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+section:nth-of-type(even) .card{background:var(--bg)}
+.card h3{margin:0 0 6px;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.chips li{background:var(--tint);color:var(--blue-d);font-size:13.5px;font-weight:600;padding:5px 12px;border-radius:999px}
+.ico{width:42px;height:42px;border-radius:11px;background:var(--blue);color:var(--on-blue);display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.timeline{position:relative;margin:0;padding:0 0 0 28px;list-style:none;border-left:3px solid var(--line)}
+.timeline li{position:relative;margin-bottom:22px}
+.timeline li::before{content:"";position:absolute;left:-37px;top:26px;width:15px;height:15px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--muted);font-size:14px;font-weight:600;margin-bottom:10px}
+.card ul.pts{margin:0;padding-left:18px;color:var(--muted)}
+.card ul.pts li{margin-bottom:6px}
+.card p{margin:0;color:var(--muted)}
+.tools{font-size:14px;font-weight:600;color:var(--blue-d);margin-top:14px}
+.plink{display:inline-block;margin-top:14px;font-weight:700;font-size:14px;border:2px solid var(--blue);padding:7px 16px;border-radius:9px}
+.plink:hover{background:var(--blue);color:var(--on-blue)}
+.cert{display:flex;gap:16px;align-items:center}
+.thumb{flex:none;width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--hero));color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:13px;line-height:1.2;padding:8px}
+.cert h3{font-size:16px}
+.contact{text-align:center}
+.contact h2::after{margin-inline:auto}
+.contact .btns{justify-content:center;margin-top:24px}
+.contact .btn.primary{background:var(--blue);color:var(--on-blue)}
+.contact .btn.ghost{border-color:var(--blue);color:var(--blue)}
+footer{text-align:center;padding:26px 20px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:32px}.hero{padding:48px 0 56px}section{padding:52px 0}.brand{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#home">Thirisha<span>.</span>S</a>
+      <div class="links">
+        <a href="#home">Home</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <p class="role">MCA final-year student seeking a Software Developer role</p>
+      <h1>Thirisha S</h1>
+      <p class="obj">I build clean, reliable software, from web apps and RPA workflows to sensor-based IoT systems. I am looking to join an IT company as a Software Developer, where I can apply my Python, SQL and web skills to real business problems and keep growing with a strong engineering team.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View my projects</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <ul class="facts" aria-label="Quick facts">
+      <li><span>Degree</span><b>MCA, expected 2027</b></li>
+      <li><span>BCA CGPA</span><b>8.89</b></li>
+      <li><span>Internships</span><b>Data Analytics, UiPath RPA</b></li>
+      <li><span>Certified</span><b>Microsoft AI-901</b></li>
+      <li><span>Location</span><b>Tiruchirappalli, India</b></li>
+    </ul>
+  </div>
+</div>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical skill set</h2>
+    <p class="lead">The tools I use to build, automate and analyse.</p>
+    <div class="grid g3">
+      <div class="card"><div class="ico">&lt;/&gt;</div><h3>Programming languages</h3><ul class="chips"><li>Python</li><li>C</li><li>C++</li></ul></div>
+      <div class="card"><div class="ico">Web</div><h3>Web development</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+      <div class="card"><div class="ico">DA</div><h3>Data analytics</h3><ul class="chips"><li>SQL</li><li>DBMS</li><li>Power BI</li><li>DAX</li><li>Excel</li><li>Data visualization</li></ul></div>
+      <div class="card"><div class="ico">RPA</div><h3>Automation</h3><ul class="chips"><li>UiPath</li><li>Robotic Process Automation</li></ul></div>
+      <div class="card"><div class="ico">IoT</div><h3>Hardware and IoT</h3><ul class="chips"><li>Arduino</li><li>Sensor integration</li></ul></div>
+      <div class="card"><div class="ico">AI</div><h3>AI tools and concepts</h3><ul class="chips"><li>AI fundamentals</li><li>Cloud computing fundamentals</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Hands-on internships in analytics and automation.</p>
+    <ol class="timeline">
+      <li class="card">
+        <h3>UiPath Automation Intern</h3>
+        <div class="meta"><span>Skywin Academy</span><span>Sep 2026</span></div>
+        <ul class="pts">
+          <li>Built UiPath RPA workflows to automate supplier onboarding and data management, reducing manual effort.</li>
+          <li>Handled supplier records with Excel and web automation activities for faster, more accurate data entry.</li>
+        </ul>
+      </li>
+      <li class="card">
+        <h3>Data Analyst Intern</h3>
+        <div class="meta"><span>Pluto Academy</span><span>May 2026 to June 2026</span></div>
+        <ul class="pts">
+          <li>Analysed student performance data in Power BI and DAX: GPA distribution, study-time patterns, attendance and risk categories.</li>
+          <li>Built interactive dashboards for performance monitoring.</li>
+          <li>Analysed 240 e-commerce transactions in Excel to find revenue trends, top categories and regional patterns, and reported them with charts.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Things I have designed and built end to end.</p>
+    <div class="grid g2">
+      <article class="card">
+        <h3>Used Cooking Oil Quality Detection System</h3>
+        <p>A sensor-based system that classifies cooking oil condition from temperature and smoke/gas readings using threshold logic. Status shows on an LCD, with LED and buzzer alerts. Thresholds were calibrated against reference values for used-oil quality.</p>
+        <div class="tools">Tools: Arduino, temperature sensor, smoke/gas sensor, LCD</div>
+        <a class="plink" href="#contact">Ask for details</a>
+      </article>
+      <article class="card">
+        <h3>Daily Rate Display App</h3>
+        <p>A responsive single-page app that shows a product's daily market price and date on mobile and desktop. It calculates day-to-day price change and percentage change automatically, and an edit panel updates values without touching source code. Local Storage keeps the latest data.</p>
+        <div class="tools">Tools: HTML, CSS, JavaScript, Local Storage</div>
+        <a class="plink" href="#contact">Ask for details</a>
+      </article>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>Research: AI-Based Resource Scheduling for Cloud Computing</h3>
+      <p>A comparative study of traditional and AI-driven scheduling (machine learning, reinforcement learning, optimisation, SLA management). Presented at an International Conference on Advanced Computing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <div class="wrap">
+    <h2>Certificates</h2>
+    <p class="lead">Verified learning in AI, automation and data science.</p>
+    <div class="grid g3">
+      <div class="card cert"><div class="thumb">Microsoft AI-901</div><div><h3>Microsoft Azure AI Fundamentals (AI-901)</h3><p>Microsoft, Sep 2026</p></div></div>
+      <div class="card cert"><div class="thumb">UiPath Academy</div><div><h3>Automation Explorer Training</h3><p>UiPath Academy, Sep 2026</p></div></div>
+      <div class="card cert"><div class="thumb">NPTEL</div><div><h3>Python for Data Science</h3><p>NPTEL, Jul to Aug 2025</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <p class="lead">A continuous computer applications path at one institution.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Master of Computer Applications (MCA)</h3><div class="meta"><span>Jamal Mohamed College, Tiruchirappalli</span></div><p>Expected 2027. Currently in the final year.</p></div>
+      <div class="card"><h3>Bachelor of Computer Applications (BCA)</h3><div class="meta"><span>Jamal Mohamed College, Tiruchirappalli</span></div><p>Completed 2025. CGPA 8.89.</p></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>Leadership and achievements</h3>
+      <ul class="pts">
+        <li>NSS President and Student In-charge: volunteered in 80+ NSS programmes and led 20+ college programmes.</li>
+        <li>Selected for the National Republic Day Parade Camp, New Delhi, after the Pre-RD Camp in Tamil Nadu.</li>
+        <li>Selected for a state-level workshop at Anna University.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p class="lead" style="margin-inline:auto">I am open to Software Developer roles and would be glad to talk about how I can contribute to your team.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:thirishasaravanan05@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://linkedin.com/in/thirisha-saravanan-477a96233">LinkedIn</a>
+      <a class="btn ghost" href="tel:+918056424175">8056424175</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© Thirisha S. Tiruchirappalli, Tamil Nadu, India</footer>
+</body>
+</html>
